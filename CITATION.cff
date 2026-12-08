@@ -3,7 +3,7 @@ message: "If you use these harnesses, please cite them as below."
 title: "Shared-key concurrency harnesses for post-quantum cryptographic libraries"
 authors:
   - family-names: "Suliman"
-    given-names: "Ayman Alsadig Mohamed"
+    given-names: "Ayman A. M."
 version: 1.0.0
 date-released: 2026-11-22
 license: MIT
